@@ -1,0 +1,11 @@
+IA_A,Diff_A,IA_B,Diff_B,N_parties,A_wins,B_wins,Nuls,A_wins_blancs,A_wins_noirs,B_wins_blancs,B_wins_noirs,Coups_moy,Temps_moy_s,Noeuds_moy,Temps_par_coup_ms
+Facile,Facile,Moyen,Moyen,50,25,25,0,0,25,0,25,50.0,3.2579,72557,65.16
+Facile,Facile,Difficile,Difficile,50,1,49,0,1,0,25,24,56.0,118.8848,2854701,2124.46
+Facile,Facile,Fort,Fort,50,25,25,0,25,0,25,0,58.1,132.0164,430633,2271.45
+Facile,Facile,Expert,Expert,50,26,24,0,25,1,24,0,65.7,172.475,238327,2626.79
+Moyen,Moyen,Difficile,Difficile,50,0,50,0,0,0,25,25,57.5,128.736,3119494,2238.89
+Moyen,Moyen,Fort,Fort,50,50,0,0,25,25,0,0,64.5,158.582,572263,2458.64
+Moyen,Moyen,Expert,Expert,50,50,0,0,25,25,0,0,77.5,205.8755,408718,2656.46
+Difficile,Difficile,Fort,Fort,50,28,22,0,25,3,22,0,61.7,276.7893,3386612,4486.05
+Difficile,Difficile,Expert,Expert,50,50,0,0,25,25,0,0,59.8,287.6153,3058563,4808.01
+Fort,Fort,Expert,Expert,50,50,0,0,25,25,0,0,56.8,271.3009,732450,4774.74
